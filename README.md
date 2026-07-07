@@ -2,7 +2,6 @@
 
 An AI-powered full-stack web application that analyzes resumes, calculates ATS scores, extracts candidate information, and provides intelligent improvement suggestions using Google's Gemini API.
 
----
 <img width="1917" height="865" alt="image" src="https://github.com/user-attachments/assets/8bd91060-2000-4515-a256-8c49d928f28f" />
 <img width="1897" height="870" alt="image" src="https://github.com/user-attachments/assets/2f0fdda4-1e42-481b-ae1b-c66c1eaa8796" />
 
